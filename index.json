@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-11-29T06:25:34.910Z",
+  "last_updated": "2026-11-29T20:08:20.817Z",
   "repositories": [
     {
       "id": "invaliddavid-uma",
@@ -41,11 +41,11 @@
       "description": "Extension repository for Mihon and variants",
       "author": "keiyoushi",
       "icon_url": "https://avatars.githubusercontent.com/u/113362897?v=4",
-      "version": "931bbe1",
+      "version": "81af584",
       "version_code": 100,
       "jar_url": "",
       "index_url": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.min.json",
-      "sources_count": 1719,
+      "sources_count": 1721,
       "size_bytes": 0,
       "min_app_version": "1.0.0",
       "github": "keiyoushi/extensions"
