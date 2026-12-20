@@ -2,5 +2,5 @@
 invaliddavid-umaUMA Extension Repousagi"4UMA Plugin for the Usagi App or other Kotatsu Forks.*InvalidDavid:fc2c245rInvalidDavid/UMA£
 dragonx943-manga-repoUsagi Manga Repousagi"EA plugin that contains some sources for Usagi, compatible with Tsuki.*
 dragonx943:e5dfe0brdragonx943/manga-repoŠ
-keiyoushi-extensionsKeiyoushi Extensionsmihon"+Extension repository for Mihon and variants*	keiyoushi:74d06d5rkeiyoushi/extensionsœ
+keiyoushi-extensionsKeiyoushi Extensionsmihon"+Extension repository for Mihon and variants*	keiyoushi:2b6a7a0rkeiyoushi/extensionsœ
 skepsun-kototoro-parsersKototoro Parsers (Auto-Build)usagi"0Manga parsers library for Kotlin/JVM and Android*skepsun:1.0.0rskepsun/kototoro-parsers
