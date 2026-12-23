@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "last_updated": "2026-12-23T05:21:16.681Z",
+  "last_updated": "2026-12-23T13:21:39.851Z",
   "repositories": [
     {
       "id": "invaliddavid-uma",
@@ -25,12 +25,12 @@
       "description": "A plugin that contains some sources for Usagi, compatible with Tsuki.",
       "author": "dragonx943",
       "icon_url": "https://avatars.githubusercontent.com/u/131387159?v=4",
-      "version": "e5dfe0b",
+      "version": "76585f3",
       "version_code": 100,
-      "jar_url": "https://github.com/dragonx943/manga-repo/releases/download/e5dfe0b/vn.jar",
+      "jar_url": "https://github.com/dragonx943/manga-repo/releases/download/76585f3/vn.jar",
       "index_url": "",
       "sources_count": 1,
-      "size_bytes": 292789,
+      "size_bytes": 292867,
       "min_app_version": "1.0.0",
       "github": "dragonx943/manga-repo"
     },
@@ -41,11 +41,11 @@
       "description": "Extension repository for Mihon and variants",
       "author": "keiyoushi",
       "icon_url": "https://avatars.githubusercontent.com/u/113362897?v=4",
-      "version": "4f20e0e",
+      "version": "80eb925",
       "version_code": 100,
       "jar_url": "",
       "index_url": "https://raw.githubusercontent.com/keiyoushi/extensions/repo/index.min.json",
-      "sources_count": 1733,
+      "sources_count": 1743,
       "size_bytes": 0,
       "min_app_version": "1.0.0",
       "github": "keiyoushi/extensions"
